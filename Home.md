@@ -10,11 +10,12 @@
    # Clone your fork of the repo into the current directory
    git clone https://github.com/DhirajKate/sample-repository.git
    # Navigate to the newly cloned directory
-   cd sample-rep`o`sitory
+   cd sample-repository
    # Assign the original repo to a remote called "upstream"
    git remote add upstream https://github.com/sample-user/sample-repository.git
-  ```
+   ```
    > we will call this local repository as a **local**
+
 
 3. Now make sure local/master, origin/master and upstream/master is in sync. For this it is better to get code from 
    upstream and pushed to origin
@@ -49,19 +50,20 @@
    upstream/master to local/working-branch , resolve the conflicts and then push code to origin/working-branch.
 
 9. Please provide meaningful and brief title to your pull request as below.
-   > [R+M]:Title of the pull request 
+   [**R+M]:Title of the pull request **
+
    You can follow below conventions.
-   > R+M -> Review and Merge
-   > R -> Review but do not merge
-   > WIP -> Work In Progress(Reviewer can review the pull request but pull request is not ready to merge yet)
-   > H -> Hold on pull request. Pull request is put on hold because of some reasons.
+     * **R+M** -> Review and Merge
+     * **R** -> Review but do not merge
+     * **WIP** -> Work In Progress(Reviewer can review the pull request but pull request is not ready to merge yet)
+     * **H** -> Hold on pull request. Pull request is put on hold because of some reasons.
    _It is not a mandatory to follow this practice but it helps a lot for reviewer to take a action on pull request._
 
 10.Add description to your pull request having below points
-   > Add details about functional change
-   > Add details about technical change(If your commit messages are in logical chunk with proper commit message then you 
+   * Add details about functional change
+   * Add details about technical change(If your commit messages are in logical chunk with proper commit message then you 
      can avoid this step)
-   > Add link to requirement document or user story. 
+   * Add link to requirement document or user story. 
    You can add more points as per your requirement in pull request.
 
 11.Now press the create pull request button to raise pull request in upstream/master. 
